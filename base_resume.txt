@@ -1,0 +1,79 @@
+Robert Bresnik 
+San Diego, CA · rbresnik@gmail.com · 619-655-0123 · www.linkedin.com/in/rbresnik · 
+
+PROFESSIONAL SUMMARY 
+IT professional, web and app developer, and digital marketing specialist with 20+ years of experience 
+delivering technology solutions, SEO strategy, and business growth. Combines hands-on technical 
+development with creative problem-solving, sales insight, and operational leadership. Known for modernizing 
+infrastructure, improving search visibility, scaling multi-location businesses, and building optimized digital 
+experiences. 
+
+HIGHLIGHT 
+Skilled at using Visual Studio Code with GPT 5.1 Codex Max to streamline development, accelerate workflow 
+speed, and improve code quality with advanced AI tools. 
+
+CORE SKILLS 
+Technical: Python, Flask, WordPress, 11ty, Hugo, HTML, CSS, JavaScript, Bootstrap, Jinja/Nunjucks, Google 
+Cloud, Firebase, GitHub 
+Marketing & SEO: SEO Strategy, SEMrush, Keyword Optimization, Analytics, Schema Markup, Digital 
+Campaigns, EDDM (Every Door Direct Mail), Branding 
+Creative: Adobe Illustrator, Photoshop, Graphic Design, UI Components, Sound Engineering 
+Additional: Security, Google Ads, Google Workspace, B2B Relationship Management 
+
+PROFESSIONAL EXPERIENCE 
+
+YASIR, INC. • Web Developer & SEO Specialist 
+ March 2023 – February 2025 | Carmel Valley, San Diego, CA 
+ ● Built and maintained responsive websites using WordPress, 11ty, Flask, HTML/CSS/JS, and Bootstrap. 
+ ● Deployed applications on Google Cloud and Firebase for performance, scalability, and security. 
+ ● Created digital assets and UI components using Adobe Illustrator and Photoshop. 
+ ● Implemented SEO strategies using SEMrush, schema markup, and technical optimization. 
+ ● Executed marketing and EDDM campaigns integrating web, print, and outreach initiatives. 
+ ● Automated reporting and workflow tasks using Python and AI tools. 
+Key Achievements: Improved website speed, boosted organic rankings, strengthened branding, and reduced 
+manual tasks through automation. 
+
+IMAGE ON, INC. • Business Partner 
+October 2021 – January 2023 | Santee, Oceanside & San Diego 
+ ● Co-founded a multi-location company specializing in embroidery, screen printing, and signage. 
+ ● Directed web development and SEO strategy to drive digital visibility and customer acquisition. 
+ ● Managed staffing, workflow, and vendor relationships across 3 operating locations. 
+ ● Acquired and maintained B2B clients, strengthening long-term revenue. 
+ ● Designed and executed digital and local marketing campaigns. 
+Key Achievements: Expanded to 3 successful locations and built a strong digital presence supporting 
+business growth. 
+
+ISQUAD REPAIR LLC • Web Developer & SEO Specialist 
+October 2014 – September 2021 | Santee, CA 
+ ● Helped scale the company from 3 to 8 locations through IT, SEO, and digital marketing initiatives. 
+ ● Improved online rankings with keyword research, on-page optimization, and technical SEO. 
+
+ 
+ ● Developed and maintained websites using WordPress, Hugo, and custom code. 
+ ● Hosted websites on Google Cloud/Firebase for enhanced performance and security. 
+ ● Designed marketing graphics and promotional materials for digital and in-store campaigns. 
+Key Achievements: Increased organic traffic, elevated brand identity, and supported multi-store expansion. 
+
+ACE UNIFORMS • Director of IT & eCommerce 
+January 2013 – September 2014 | San Diego, CA 
+ ● Managed Microsoft Servers, Active Directory, and network security for 60 users across 3 locations. 
+ ● Oversaw server, switch, and network hardware installation and configuration. 
+ ● Directed backups and data protection using N2/Synology and cloud systems. 
+ ● Led eCommerce modernization and digital operations. 
+Key Achievements: Grew eCommerce revenue by 900% and reduced IT operating costs. 
+
+MOBILE PC TECHS • Systems Engineer / Founder 
+February 2001 – December 2012 | San Diego, CA 
+ ● Founded and operated an IT services business supporting local clients. 
+ ● Delivered Windows, networking, TCP/IP, and Office troubleshooting for diverse users. 
+ ● Performed system upgrades, installations, and hands-on repairs. 
+ ● Maintained security and reliability via updates, service packs, and group policy management. 
+Key Achievements: Built and sustained long-term client relationships and ensured high system reliability. 
+
+EDUCATION 
+San Diego State University • B.A., Communication (1986–1990) 
+Biola University • Graduate Studies in Theology & Philosophy (1990–1993) 
+
+ 
+ 
+

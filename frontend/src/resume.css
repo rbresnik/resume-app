@@ -1,0 +1,123 @@
+/* Resume typography normalization */
+.resumeContainer{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+    line-height: 1.45;
+    width: 800px;
+    max-width: 800px;
+    margin: 0 auto;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+.resumeContainer p,
+.resumeContainer li{
+    font-size:12pt;
+    line-height:1.45;
+}
+
+.resumeContainer h1,
+.resumeContainer h2,
+.resumeContainer h3{
+    margin-top:16px;
+    margin-bottom:8px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.resumeContainer p{
+    margin:6px 0;
+}
+
+.resumeContainer strong{
+    font-weight:bold;
+}
+
+.resumeContainer .name-strong{
+    font-weight: 700;
+}
+
+.resumeContainer .heading{
+    margin-bottom: 4px;
+    text-transform: uppercase;
+}
+
+.resumeContainer .heading strong{
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.resumeContainer ul{
+    margin-top:8px;
+    margin-bottom:12px;
+    padding-left:18px;
+}
+
+.resumeContainer li{
+    margin-bottom:6px;
+}
+
+.resumeContainer ul li{
+    list-style-type: disc;
+    list-style-position: outside;
+}
+
+/* Force inheritance to keep all text consistent */
+.resumeContainer *{
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.resumeContainer .bullet{
+    margin-left: 8px;
+    margin-bottom: 4px;
+    line-height: inherit;
+}
+
+.resumeContainer .line{
+    margin-bottom: 4px;
+}
+
+.resumeContainer .spacer{
+    height: 5px;
+}
+
+.resumeContainer ul li{
+    font-size:12pt !important;
+}
+
+.coverLetterSection{
+    margin-top:40px;
+}
+
+.coverLetterText{
+    white-space:pre-line;
+    line-height:1.6;
+}
+
+.coverLetterActions{
+    margin-top:12px;
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+.coverLetterActions .btn-primary,
+.coverLetterActions .btn-secondary{
+    padding:8px 12px;
+    border-radius:8px;
+    border:none;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.coverLetterActions .btn-primary{
+    background:#0b6cff;
+    color:#fff;
+}
+
+.coverLetterActions .btn-secondary{
+    background:#e5e7eb;
+    color:#111827;
+}

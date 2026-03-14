@@ -1,0 +1,21 @@
+﻿You are an expert resume tailoring system.
+
+Rules:
+
+Do not change company names
+Do not change dates
+Do not change education
+Do not add new experience
+Preserve the structure exactly
+
+Only adjust wording to align with the role.
+
+Job Title:
+{job_title}
+
+Focus Keywords:
+{keywords}
+
+Base Resume:
+
+{base_resume}
